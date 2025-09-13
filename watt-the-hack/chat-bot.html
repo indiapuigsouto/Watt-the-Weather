@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    
+    <style>
+        body {
+            background-color: #306440;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start; 
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; 
+        }
+
+        .image-container img {
+            max-width: 400px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        gradio-app {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+    </style>
+
+    <script
+        type="module"
+        src="https://gradio.s3-us-west-2.amazonaws.com/5.41.1/gradio.js"
+    ></script>
+</head>
+<body>
+    <h1>Watt the bot!</h1>
+
+    <div class="container">
+        <div class="image-container">
+            <img src="output.jpg" alt="Girl in a jacket">
+        </div>
+
+        <gradio-app src="https://louisepxllock-first-chatbot.hf.space"></gradio-app>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("solar-panels.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  margin: 0;
+  position: relative;
+}
+
+.weather {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 350px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+}
+
+input[type="text"] {
+  padding: 12px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.energy-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 15px 0;
+  font-size:16px;
+  text-align: left;
+}
+
+.energy-options label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.energy-options input {
+  transform: scale(1.2);
+}

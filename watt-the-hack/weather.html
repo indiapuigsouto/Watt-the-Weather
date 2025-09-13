@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Finder</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+  <div class="weather">
+    <h2>Weather</h2>
+    <div class="result" id="result">Enter a city</div>
+    <input type="text" id="city" placeholder="Enter city name">
+
+    <div class="energy-options">
+      <label>Temperature <input type="checkbox" id="temperature" checked></label>
+      <label>Windspeed <input type="checkbox" id="wind"></label>
+      <label>Humidity <input type="checkbox" id="humidity"></label>
+    </div>
+
+    <button onclick="getWeather()">Search</button>
+    
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>

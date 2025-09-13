@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Energy in the UK</title>
+  
+
+  <link rel="stylesheet" href="styles.css">
+  
+
+  <link rel="stylesheet" href="earth.css">
+  
+  <style>
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__buttons">
+      <a href="weather.html" class="button-56" role="button">Weather Watt-cher</a>
+      <a href="solar.html" class="button-56" role="button">Solar Calculator</a>
+      <a href="chat-bot.html" class="button-56" role="button">Chatbot</a>
+
+    </div>
+  </header>
+
+
+  <section id="hi-bit" class="hi-section">
+
+    <div class="typewriter">
+      <div>
+        <p>Watt in the world!</p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <canvas id="earthCanvas"></canvas>
+      <div class="controls">
+        <label>
+          Simulated 24-hour duration:
+          <select id="speed">
+            <option value="60000">60 s (fast demo)</option>
+            <option value="600000">10 mins</option>
+            <option value="86400000">24 hours</option>
+          </select>
+        </label>
+        <button id="toggle">Pause</button>
+      </div>
+
+      <div class="controls">
+        <label>
+          Location: 
+          <input type="text" id="locationInput" placeholder="e.g. Chile">
+        </label>
+        <button id="goBtn">Go</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <script src="earth.js"></script>
+</body>
+</html>
